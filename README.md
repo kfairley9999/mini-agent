@@ -290,6 +290,10 @@ I designed and directed this project and built it with AI coding agents: I set t
 - A local retrieval tool beside web search.
 - OpenTelemetry spans for the same trace the CLI already prints.
 
+## Tech stack
+
+Python 3.11+, rich, ddgs web search, OpenAI-compatible HTTP to Groq or Gemini, offline mock policy. Tests: pytest.
+
 ## Development
 
 ```bash
